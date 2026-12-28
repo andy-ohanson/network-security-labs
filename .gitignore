@@ -1,0 +1,16 @@
+incoming/
+*.docx
+*.doc
+*.pdf
+*.zip
+*.env
+.env.*
+*.pem
+*.key
+*.pfx
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+~$*
