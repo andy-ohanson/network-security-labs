@@ -68,4 +68,4 @@ A content hash can flag a change relative to a trusted reference. Protect the ma
 
 The demonstration checks regular files in one directory. It cannot establish intent, attribute changes or detect edits reversed between checks. It does not track permissions or timestamps. MD5 and SHA-1 are included for historical comparison. [Security notes](docs/security.md)
 
-The Python automation was tested locally on Windows. The original Kali screenshots document the earlier lab. The Ubuntu workflow remains unverified.
+The screenshots document the original Kali Linux experiments. For the later Python automation, **all 16 unit tests passed on each platform** in GitHub Actions on [Windows](https://github.com/andy-ohanson/network-security-labs/actions/runs/52412815269/job/162128817582) and [Ubuntu](https://github.com/andy-ohanson/network-security-labs/actions/runs/52412815269/job/162128817860).
