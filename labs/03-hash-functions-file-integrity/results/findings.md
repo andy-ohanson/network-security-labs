@@ -40,8 +40,10 @@ The [integrity script](../scripts/file_integrity.py) kept the baseline in memory
 
 On 26 December 2026, all 16 unit tests passed locally on Windows with Python 3.12.3 and again with Python 3.12.14. The tests cover known hash values, repeated inputs, bit differences, incorrect references, file changes, recovery and read errors. The malformed baseline cases exercise the in-memory mapping, including empty input, invalid names and incorrect digest lengths or characters. The script does not parse a manifest file.
 
+On 28 December 2026, GitHub Actions ran the Python unit tests on [Windows](https://github.com/andy-ohanson/network-security-labs/actions/runs/52412815269/job/162128817582) and [Ubuntu](https://github.com/andy-ohanson/network-security-labs/actions/runs/52412815269/job/162128817860). Both jobs passed all 16 tests. These checks covered the portfolio scripts. The original Kali Linux results come from the terminal captures above.
+
 ## Evidence limits
 
 The report uses both `employees.txt` and `employee.txt`. The manifest and terminal checks use the singular name, which the scripts follow. The final screenshot shows a failed employee check but omits the edit command. The Python run independently tested the reported capitalization change.
 
-The report describes permission and timestamp changes without corresponding terminal output. Those checks remain unverified. The supplied materials contained a report with screenshots and no original scripts or standalone sample files. The new scripts were tested on Windows only. The original Linux environment and its tool versions were unavailable for a fresh run.
+The report describes permission and timestamp changes without corresponding terminal output. Those checks remain unverified. The supplied materials contained a report with screenshots and no original scripts or standalone sample files. The original Kali Linux environment and its tool versions were unavailable for a fresh run.
